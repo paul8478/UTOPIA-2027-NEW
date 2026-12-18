@@ -725,7 +725,7 @@ export function HomeShowcase() {
               cursorMode="magnetic"
               className="!min-h-[60px] !rounded-full !border-0 !bg-gradient-to-r !from-[#d9381e] !via-[#eb5e28] !to-[#f5a832] !px-11 !py-4 !text-base !font-extrabold !tracking-wide !text-[#fcf6ea] shadow-[0_16px_38px_rgba(217,56,30,0.34)] transition-transform duration-300 hover:-translate-y-0.5 hover:scale-[1.03] sm:!px-14 sm:!text-lg"
             >
-              Become a Sponsorss
+              Become a Sponsor
               <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
             </Button>
 
